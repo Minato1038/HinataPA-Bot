@@ -1,12 +1,15 @@
-
 name: HinataPA Bot
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
   run-bot:
     runs-on: ubuntu-latest
+
     steps:
       - name: Get bot code
         uses: actions/checkout@v4
